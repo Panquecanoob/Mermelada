@@ -13,8 +13,8 @@ class Cl_Mermelada {
         case 2: porcentaje = 0.30; break;
         case 3: porcentaje = 0.25; break; 
         case 4: porcentaje = 0.20; break;
-        case 5: porcentaje = 0.10; break; 
-        default: porcentaje = 0.40; 
+        case 5: porcentaje = 0.40; break; 
+        case 6: porcentaje = 0.10; break;
     }
     return this.costo * porcentaje;
 }
